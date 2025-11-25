@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manual de Estilo para la Comunicación Política</title>
+
+  <style>
+:root {
+  --azul-oscuro: #1f2a44;
+  --azul: #2f4a7b;
+  --azul-claro: #4a6fa5;
+  --dorado: #000224;
+  --gris-fondo: #f4f4f4;
+  --gris-texto: #555;
+  --blanco: #ffffff;
+  --shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  --radius: 8px;
+  font-family: "Segoe UI", Roboto, sans-serif;
+}
+body {
+  margin: 0;
+  background: var(--gris-fondo);
+  color: var(--gris-texto);
+}
+.header {
+  background: var(--azul-oscuro);
+  color: var(--blanco);
+  padding: 16px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: var(--shadow);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+.logo {
+  background: var(--dorado);
+  color: var(--azul-oscuro);
+  font-weight: 700;
+  padding: 10px 16px;
+  border-radius: var(--radius);
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.category-grid {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 40px;
+}
+.category-card {
+  background: var(--blanco);
+  padding: 20px;
+  width: 200px;
+  text-align: center;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  cursor: pointer;
+  transition: 0.2s;
+  font-weight: 600;
+  color: var(--azul-oscuro);
+}
+.category-card:hover {
+  background: var(--azul-claro);
+  color: var(--blanco);
+}
+.section {
+  display: none;
+  padding: 50px 40px;
+  background: var(--blanco);
+  margin: 40px auto;
+  max-width: 1000px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+.section h2 {
+  color: var(--azul-oscuro);
+  margin-top: 0;
+}
+.section h3 {
+  color: var(--azul);
+  margin-top: 28px;
+  margin-bottom: 16px;
+}
+.section h4 {
+  color: var(--azul-oscuro);
+  margin-top: 20px;
+  margin-bottom: 12px;
+}
+.footer {
+  background: var(--azul-oscuro);
+  color: var(--blanco);
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+.back-btn, .next-btn {
+  margin: 20px auto;
+  padding: 10px 20px;
+  background: var(--azul-oscuro);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  display: none;
+}
+.next-btn:hover, .back-btn:hover { 
+  background: var(--azul-claro); 
+}
+.section p {
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+blockquote {
+  background: var(--gris-fondo);
+  padding: 16px;
+  border-left: 4px solid var(--dorado);
+  margin: 20px 0;
+  font-style: italic;
+}
+ul {
+  padding-left: 24px;
+  margin-bottom: 16px;
+}
+li {
+  margin-bottom: 8px;
+}
+.image-container {
+  text-align: center;
+  margin: 30px 0;
+}
+.image-container img {
+  max-width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+.bibliography-list {
+  padding-left: 24px;
+  margin-top: 20px;
+}
+.bibliography-list li {
+  margin-bottom: 16px;
+  line-height: 1.6;
+}
+</style>
+</head>
+<body>
+
+  <header class="header">
+    <div class="logo">
+      <img src="https://media.istockphoto.com/id/1316849879/es/vector/alebrije-de-una-cultura-mexicana-iguana.jpg?s=612x612&w=0&k=20&c=zE65YcP0gDauCN81bxAmGordDp4B6MHQwlQ1xw-taxA=" alt="" width="50" height="50">
+      Manual Maestro
+    </div>
+    <p>Manual Maestro de Comunicación Política</p>
+    <p>Preparatoria Regional de Tala 5°E T/M</p>
+  </header>
+
+  <button class="back-btn">Regresar</button>
+
+  <section class="section" style="display:block;">
+    <h2>Introducción</h2>
+    <p>En nuestro mundo digital, no solo se da a conocer las tendencias, videos o el entretenimiento, si no que ambien se es muy precente el tema de la politica, ya que desde la implementación del internet ahora es mas facil transmitir todos los casos, votos, y la democracia general a todos lados.</p>
+    <p>Pero que tal si te digo que aun que los temas politicos serios, aun asi tienen que seguir las tendencias para darlas a ver. La comunicación política moderna requiere estrategia, autenticidad y adaptabilidad. Este documento servirá como guía para políticos, asesores, comunicadores y estudiantes interesados en dominar el arte de transmitir mensajes políticos de manera efectiva en la era digital.</p>
+    
+    <div class="image-container">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgwAZB1hxRtQE2IEoL10npvtonNFKjd44vmPKhE8nRoywr13mVHqH5b_4Uuqr_KHPWaS0&usqp=CAU" alt="Comunicación Política Efectiva" width="600" height="750">
+    </div>
+  </section>
+
+  <div class="category-grid">
+    <div class="category-card" data-target="cap1">Estilos de Comunicación</div>
+    <div class="category-card" data-target="cap2">Máximas de Grice</div>
+    <div class="category-card" data-target="cap3">Análisis del Discurso</div>
+    <div class="category-card" data-target="cap4">Checklist</div>
+    <div class="category-card" data-target="conclusion">Conclusión</div>
+    <div class="category-card" data-target="bibliografia">Bibliografía</div>
+  </div>
+
+  <main>
+
+    <section id="cap1" class="section">
+      <h2>TEMA 1 — Estilos de Comunicación: Directo e Indirecto</h2>
+      
+      <h3>Introducción</h3>
+      <p>Los estilos de comunicación, entre ellos el estilo directo y el estilo indirecto, son herramientas que permiten transmitir mejor la información. En el ámbito gubernamental, estos estilos ayudan a comunicar mensajes de forma clara, evitar confusiones o expresar críticas y sugerencias sin señalar directamente a una persona o grupo.</p>
+
+      <h3>Estilo Directo</h3>
+      <p>El estilo directo es un tipo de comunicación cuyo objetivo principal es que la información se entienda sin ningún problema. Se caracteriza por:</p>
+      <div class="image-container">
+        <img src="https://www.anahuac.mx/mexico/sites/default/files/inline-images/Nuevo-Centro-Anahuac-de-Liderazgo-en-Politica-.jpg" alt="Estilos de Comunicación">
+      </div>
+      <ul>
+        <li>comunicar información literal y clara,</li>
+        <li>usar oraciones cortas y precisas,</li>
+        <li>asumir responsabilidad directamente,</li>
+        <li>dar instrucciones claras cuando es necesario.</li>
+      </ul>
+      
+      <blockquote>
+        “Solicitamos el apoyo del gobierno para discutir el presupuesto destinado a la seguridad de nuestro país. Esto es obligatorio para brindar una mejor protección a los habitantes del país.”
+      </blockquote>
+
+      <h3>Estilo Indirecto</h3>
+      <p>El estilo indirecto suaviza el mensaje y puede dar un doble sentido a lo que se dice. Se utiliza principalmente para:</p>
+      <ul>
+        <li>evitar señalar directamente a una persona o grupo,</li>
+        <li>expresar críticas sin confrontación,</li>
+        <li>utilizar ironía o comparaciones para reforzar el mensaje.</li>
+      </ul>
+      
+      <blockquote>
+        “Sería una pena que el crimen tomara control del país y que el gobierno no pudiera hacer nada después, especialmente cuando algunos no quieren discutir el presupuesto destinado a la seguridad.”
+      </blockquote>
+
+      <h3>Conclusión</h3>
+      <p>Cada estilo tiene su propia forma de comunicar: el directo es claro y literal, mientras que el indirecto utiliza ironía o suavidad para evitar confrontaciones directas.</p>
+      
+      <button class="next-btn" data-next="cap2">Siguiente</button>
+    </section>
+
+    <section id="cap2" class="section">
+      <h2>✅ TEMA 2 — Máximas de Grice en la Comunicación Política</h2>
+      
+      <h3>Introducción</h3>
+      <p>Las Máximas de Grice fueron establecidas por el filósofo Paul Grice. Son herramientas básicas para mantener una conversación adecuada y responder de forma correcta a lo que se solicita. Dominar estas máximas permite controlar la forma en que se comparte la información.</p>
+      <p>Las máximas se dividen en cuatro: <em>cantidad, calidad, relación y manera</em>. Cada una establece reglas específicas que ayudan a mejorar la comunicación.</p>
+<div class="image-container">
+        <img src="https://img.freepik.com/vector-gratis/promocion-evento-dia-presidente-ilustracion_23-2148796092.jpg?semt=ais_hybrid&w=740&q=80" alt="Máximas de Grice">
+      </div>
+      <h4>Máxima de Cantidad</h4>
+      <p>Consiste en dar la información necesaria: ni más, ni menos.</p>
+      <blockquote>
+        “El gobernador del estado de Jalisco llega mañana a las 3:30 en la presidencia.”
+      </blockquote>
+
+      <h4>Máxima de Calidad</h4>
+      <p>Establece que la información debe ser verdadera y comprobable.</p>
+      <blockquote>
+        “La solicitud que se llevó a cabo para mejorar la seguridad fue aprobada.”
+      </blockquote>
+
+      <h4>Máxima de Relación</h4>
+      <p>Indica que la información debe estar relacionada con el tema de conversación.</p>
+      <p><strong>Pregunta:</strong> “¿Seguirán ayudando a las personas mayores?”<br>
+      <strong>Respuesta:</strong></p>
+      <blockquote>
+        “Se seguirá dando apoyo a las personas mayores, pero no solo a ellas, sino a todos los habitantes para brindar un mejor cuidado.”
+      </blockquote>
+
+      <h4>Máxima de Manera</h4>
+      <p>La información debe presentarse de manera clara, sin confusión.</p>
+      <blockquote>
+        “Se abrirán más hospitales para brindar una mejor atención.”
+      </blockquote>
+
+      <h3>Conclusión</h3>
+      <p>Estas máximas ayudan a que la comunicación política sea estable, clara y eficaz.</p>
+      
+      <button class="next-btn" data-next="cap3">Siguiente</button>
+    </section>
+
+    <section id="cap3" class="section">
+      <h2>✅ TEMA 3 — Análisis del Discurso, Tono y Voz</h2>
+      
+      <h3>Introducción</h3>
+      <p>El análisis del discurso permite comprender no solo lo que se dice, sino <em>cómo se dice</em>. En cualquier contexto, el tono y la voz son elementos importantes, ya que determinan cómo una persona es percibida por la ciudadanía. Esto convierte al discurso en una herramienta poderosa para generar confianza.</p>
+      <p>En la comunicación, la <em>voz digital</em> representa la personalidad con la que una persona se expresa, y se acompaña de un <em>tono</em> que se adapta al mensaje, ya sea firme, suave, cercano u otro.</p>
+
+      <h3>Ejemplos de Uso de Voz y Tono</h3>
+      
+      <h4>Voz clara, formal y objetiva</h4>
+      <blockquote>
+        “El presidente agradece su colaboración y el tiempo destinado para asistir a esta reunión, la cual se lleva a cabo con la finalidad de discutir la economía del país.”
+      </blockquote>
+
+      <h4>Voz cercana</h4>
+      <blockquote>
+        “Agradecemos al país por su espera, la cual hemos sabido aprovechar para dar una mejor economía a los habitantes del país.”
+      </blockquote>
+<div class="image-container">
+        <img src="https://www.shutterstock.com/image-vector/isometric-tv-studio-politician-addresses-260nw-2511663297.jpg" alt="Análisis del Discurso">
+      </div>
+      <h3>Conclusión</h3>
+      <p>El tono puede variar según la situación, ya que se aplica uno distinto dependiendo del mensaje que se desea transmitir. Tanto el tono como la voz ayudan a proyectar seguridad, claridad y confianza hacia la ciudadanía.</p>
+      
+      <button class="next-btn" data-next="cap4">Siguiente</button>
+    </section>
+
+    <section id="cap4" class="section">
+      <h2>✅ Checklist del Político Antes de Comunicar</h2>
+      
+      <p>Basado en coherencia, congruencia y corrección de estilo integral</p>
+      <p>Antes de publicar un mensaje, emitir un comunicado o expresar una postura pública, es fundamental revisar la calidad del discurso. La corrección de estilo integral permite garantizar que cada mensaje cumpla con estándares de claridad, precisión y coherencia.</p>
+      <p>Este checklist se forma de los elementos presentes en tu documento:</p>
+
+      <div class="image-container">
+        <img src="https://static.vecteezy.com/system/resources/previews/003/090/121/non_2x/verified-and-checked-list-vector.jpg" alt="Checklist de Comunicación" height="750" width="600">
+      </div>
+      <h3>1. Claridad</h3>
+      <p>Antes de comunicar, el político debe verificar si el mensaje puede ser comprendido fácilmente por cualquier ciudadano sin necesidad de explicaciones adicionales. La claridad implica eliminar tecnicismos innecesarios.</p>
+
+      <h3>2. ¿Es coherente?</h3>
+      <p>La coherencia evalúa si el mensaje mantiene un flujo lógico de ideas, es decir, si cada oración se conecta naturalmente con las siguientes. Un discurso coherente presenta un orden estructurado: primero expone el contexto, luego el propósito y finalmente las acciones o conclusión.</p>
+      <blockquote>
+        “Hoy supervisaré los avances en el nuevo centro de vigilancia. Nuestro objetivo es fortalecer la seguridad en cada comunidad con tecnología que permita responder más rápido a emergencias.”
+      </blockquote>
+
+      <h3>3. Congruencia</h3>
+      <p>La congruencia implica que el mensaje sea consistente con la trayectoria, principios y valores públicos del político. Antes de comunicarse, es importante preguntarse:</p>
+      <ul>
+        <li>¿Este mensaje está alineado con lo que he dicho antes?</li>
+        <li>¿Refleja mis compromisos públicos y mi estilo de liderazgo?</li>
+        <li>¿Respeta la línea discursiva de mi proyecto político?</li>
+      </ul>
+      <p>Cuando un contenido es incongruente, genera desconfianza y abre espacio a críticas y señalamientos.</p>
+
+      <h3>4. Tono institucional</h3>
+      <p>El tono institucional debe reflejar respeto, profesionalismo y responsabilidad. En redes sociales, donde predomina el ambiente informal, es importante que el político no caiga en excesos de familiaridad.</p>
+
+      <h3>5. Precisión y firmeza</h3>
+      <p>Un mensaje político debe ser preciso y firme. Antes de publicarlo, se debe revisar si existen frases que puedan interpretarse de distintas maneras o que generen dudas sobre la postura política.</p>
+      <blockquote>
+        “Hoy realizaremos un recorrido por distintas zonas del municipio y dialogaremos con vecinas y vecinos sobre las principales problemáticas que les afectan. Nuestro equipo ya trabaja en soluciones concretas para atender sus necesidades.”
+      </blockquote>
+
+      <p>Este proceso garantiza que cada mensaje emitido por un político sea claro, confiable, coherente y responsable.</p>
+      
+      <button class="next-btn" data-next="conclusion">Siguiente</button>
+    </section>
+
+    <section id="conclusion" class="section">
+      <h2>Conclusión</h2>
+      
+      <p>La comunicación política efectiva en la era digital requiere una combinación estratégica de autenticidad, claridad y adaptabilidad. A lo largo de este manual, hemos explorado los fundamentos esenciales que todo comunicador político debe dominar:</p>
+      
+      <p>1. <strong>Los estilos de comunicación directo e indirecto</strong> ofrecen herramientas versátiles para adaptar el mensaje al contexto y los objetivos comunicativos.</p>
+      
+      <p>2. <strong>Las Máximas de Grice</strong> proporcionan un marco ético y funcional para mantener conversaciones políticas efectivas y responsables.</p>
+       <div class="image-container">
+        <img src="https://cmsudi.udelistmo.edu/sites/default/files/2022-07/que-es-ciencia-politica.png" alt="Conclusión y Acción">
+      </div>
+      <p>3. <strong>El análisis del discurso, tono y voz</strong> permite comprender cómo se construye la percepción pública y cómo proyectar confianza y credibilidad.</p>
+      
+      <p>4. <strong>El checklist integral</strong> ofrece una herramienta práctica para evaluar cada mensaje antes de su publicación, asegurando coherencia, congruencia y claridad.</p>
+      
+      <p>Este manual no es un conjunto rígido de reglas, sino una guía flexible que debe adaptarse a las necesidades específicas de cada situación comunicativa. La comunicación política efectiva es un arte que se perfecciona con la práctica, la reflexión y la disposición a aprender continuamente.</p>
+      
+      <button class="next-btn" data-next="bibliografia">Siguiente</button>
+    </section>
+
+    <section id="bibliografia" class="section">
+      <h2>Bibliografía</h2>
+      
+      <ul class="bibliography-list">
+        <li>Grice, H. Paul. <em>Logic and Conversation</em>. Harvard University Press, 1975.<br>
+        (Referencia original sobre las Máximas de Grice, que son la base teórica del segundo tema.)</li>
+        
+        <li>Documento proporcionado por la autora. <em>Comunicación Directa e Indirecta; Máximas de Grice; Análisis del Discurso</em>.</li>
+        
+        <li>Material de elaboración propia. Adaptación política de los contenidos proporcionados, desarrollada a partir de los textos enviados por la autora, manteniendo su información original y solo ajustando redacción y estructura.</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>©️ Manual de Estilo 2025 — Proyecto académico — 24/11/2025</p>
+  </footer>
+
+<script>
+  const cards = document.querySelectorAll('.category-card');
+  const intro = document.querySelector('body > .section');
+  const sections = document.querySelectorAll('main .section');
+  const backBtn = document.querySelector('.back-btn');
+  const nextButtons = document.querySelectorAll('.next-btn');
+  const grid = document.querySelector('.category-grid');
+
+  // Entrar al capítulo
+  cards.forEach(card => {
+    card.addEventListener('click', () => {
+      intro.style.display = 'none';
+      grid.style.display = 'none';
+      sections.forEach(sec => sec.style.display = 'none');
+
+      // Mostrar sección elegida
+      const target = document.getElementById(card.dataset.target);
+      target.style.display = 'block';
+
+      // Mostrar su botón siguiente
+      const nextBtn = target.querySelector('.next-btn');
+      if (nextBtn) nextBtn.style.display = 'block';
+
+      backBtn.style.display = 'block';
+    });
+  });
+
+  // Botón siguiente
+  nextButtons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      // Ocultar todo
+      sections.forEach(sec => sec.style.display = 'none');
+
+      // Mostrar siguiente
+      const next = document.getElementById(btn.dataset.next);
+      next.style.display = 'block';
+
+      // Oculta el botón si es bibliografía
+      const nextNext = next.querySelector('.next-btn');
+      if (nextNext) nextNext.style.display = 'block';
+
+      backBtn.style.display = 'block';
+    });
+  });
+
+  // Regresar al inicio
+  backBtn.addEventListener('click', () => {
+    intro.style.display = 'block';
+    grid.style.display = 'flex';
+    sections.forEach(sec => sec.style.display = 'none');
+    backBtn.style.display = 'none';
+  });
+</script>
+
+</body>
+</html>
